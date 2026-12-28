@@ -6,7 +6,7 @@ The system provides separate dashboards and role-based access for Students, Facu
 
 ## Features
 
-### 1. User Authentication & Access Control
+### 1.  User Authentication & Access Control 
 - Secure user login.
 - Role-based access for Students, Faculty, and HOD/Admin.
 - Change password functionality.
